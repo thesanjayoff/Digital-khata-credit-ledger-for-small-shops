@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/config.ts","./src/main.tsx","./src/i18n/en.ts","./src/i18n/index.ts","./src/i18n/ta.ts","./src/lib/dates.ts","./src/lib/ids.ts","./src/lib/ledger.ts","./src/lib/money.ts","./src/lib/text.ts","./src/lib/types.ts","./tests/ledger.test.ts","./tests/money.test.ts","./vite.config.ts"],"version":"5.9.3"}

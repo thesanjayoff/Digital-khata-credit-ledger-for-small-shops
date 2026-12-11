@@ -168,6 +168,8 @@ export interface GstInvoice {
   createdAt: string;
 }
 
+export type MessageTone = 'friendly' | 'neutral' | 'firm';
+
 export interface Settings {
   language: 'ta' | 'en';
   shopName: string;
@@ -187,6 +189,13 @@ export interface Settings {
   globalRemindersEnabled: boolean;
   reminderCapDays: number;
   reminderMaxPerWeek: number;
+  messageTemplates: Record<MessageTone, { en: string; ta: string }>;
+  reminderDelivery: 'manual' | 'whatsapp_business' | 'sms_gateway';
+  reminderProviderKey?: string;
+  voiceProvider: 'device' | 'bhashini' | 'sarvam';
+  voiceProviderEndpoint?: string;
+  confirmOtpEnabled: boolean;
+  confirmOtpThresholdPaise: number;
   syncUrl: string;
   syncShopId: string;
   syncAuthToken: string;
@@ -202,6 +211,15 @@ export interface Settings {
   posApiKey?: string;
   statementPublicUrl?: string;
   minuteOfDayReminder?: number;
+  hasSeededDemo: boolean;
+  backupReminder: boolean;
+  backupReminderAt?: string;
+}
+
+export interface SnapshotMeta {
+  id: string;
+  at: string;
+  size: number;
 }
 
 export interface AppState {
@@ -216,6 +234,7 @@ export interface AppState {
   conflicts: ConflictRecord[];
   cashBook: CashBookDay[];
   invoices: GstInvoice[];
+  snapshots: SnapshotMeta[];
   loaded: boolean;
   demo: boolean;
 }
