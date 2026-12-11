@@ -1,0 +1,24 @@
+:root {
+  color-scheme: light;
+  --green-900: #0b3d27;
+  --green-800: #0f5132;
+  --green-700: #14663f;
+  --green-100: #e3efe8;
+  --cream: #fbf7ef;
+  --paper: #fffdf8;
+  --ink: #1d2a24;
+  --muted: #62726a;
+  --line: #e3ddd2;
+  --red: #a5342b;
+  --amber: #a8640a;
+  --blue: #235b8a;
+  --radius: 16px;
+  font-family: 'Noto Sans Tamil', 'Latha', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: var(--cream); color: var(--ink); -webkit-font-smoothing: antialiased; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
